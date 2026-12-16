@@ -1,0 +1,23 @@
+2026-12-15 00:41:35,709 INFO src.indexing: Завантаження ембедінг-моделі intfloat/multilingual-e5-small (cpu)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-15 00:41:36,188 WARNING huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3159.03it/s]
+2026-12-15 00:41:39,183 INFO src.retrieval: Завантаження reranker BAAI/bge-reranker-v2-m3 (cpu)
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   4%|▎         | 14/393 [00:00<00:02, 136.38it/s]Loading weights:   8%|▊         | 30/393 [00:00<00:03, 118.58it/s]Loading weights:  11%|█         | 43/393 [00:00<00:03, 113.92it/s]Loading weights:  14%|█▍        | 55/393 [00:00<00:02, 112.86it/s]Loading weights:  19%|█▉        | 75/393 [00:00<00:02, 135.85it/s]Loading weights:  23%|██▎       | 89/393 [00:00<00:02, 117.21it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 493.36it/s]
+2026-12-15 00:47:26,342 INFO src.indexing: Завантаження ембедінг-моделі models/e5-small-netline (cpu)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2684.13it/s]
+2026-12-15 00:53:02,669 INFO src.indexing: Завантаження ембедінг-моделі C:\unikmain\kursa4\models\e5-small-netline-seed42 (cpu)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2813.66it/s]
+2026-12-15 00:53:06,515 INFO src.indexing: Завантаження ембедінг-моделі C:\unikmain\kursa4\models\e5-small-netline-seed43 (cpu)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2704.77it/s]
+2026-12-15 00:53:10,318 INFO src.indexing: Завантаження ембедінг-моделі C:\unikmain\kursa4\models\e5-small-netline-seed44 (cpu)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2685.74it/s]
+2026-12-15 00:53:14,761 INFO src.indexing: Завантаження ембедінг-моделі intfloat/multilingual-e5-base (cpu)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 34/199 [00:00<00:00, 321.99it/s]Loading weights:  34%|███▎      | 67/199 [00:00<00:00, 284.86it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 849.68it/s]
+            модель  метод      recall@1      recall@5        mrr@10       ndcg@10
+ e5-small (базова)  dense         0.605         0.849         0.769         0.774
+ e5-small (базова) hybrid         0.618         0.868         0.788         0.790
+e5-small донавчена  dense 0.697 ± 0.023 0.906 ± 0.004 0.838 ± 0.015 0.843 ± 0.011
+e5-small донавчена hybrid 0.664 ± 0.007 0.901 ± 0.000 0.820 ± 0.003 0.835 ± 0.002
+  e5-base (базова)  dense         0.691         0.901         0.832         0.831
+  e5-base (базова) hybrid         0.678         0.914         0.831         0.834

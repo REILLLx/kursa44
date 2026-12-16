@@ -1,0 +1,680 @@
+{"query": "де взяти логін і пароль для входу в систему", "section_id": "cabinet#s1", "split": "train"}
+{"query": "не можу залогинитись по номеру договору", "section_id": "cabinet#s1", "split": "train"}
+{"query": "як змінити початковий пароль на свій", "section_id": "cabinet#s1", "split": "train"}
+{"query": "як відновити доступ якщо не пам'ятаю пароль", "section_id": "cabinet#s2", "split": "train"}
+{"query": "смс з кодом відновлення не надходить бо змінився номер", "section_id": "cabinet#s2", "split": "train"}
+{"query": "чому заблокували кабінет і на скільки часу", "section_id": "cabinet#s2", "split": "train"}
+{"query": "як скинути пароль через телефон", "section_id": "cabinet#s2", "split": "val"}
+{"query": "як включити паузу на час відпустки", "section_id": "cabinet#s3", "split": "train"}
+{"query": "де подивитися історію оплат", "section_id": "cabinet#s3", "split": "train"}
+{"query": "де скачать додаток для телефону", "section_id": "cabinet#s4", "split": "train"}
+{"query": "як налаштувати вхід по відбитку пальця в застосунку", "section_id": "cabinet#s4", "split": "train"}
+{"query": "як поставити програму для перегляду тв", "section_id": "cabinet#s4", "split": "train"}
+{"query": "де дивитися сповіщення про аварії на лінії", "section_id": "cabinet#s4", "split": "train"}
+{"query": "скинути мак адресу", "section_id": "cabinet#s5", "split": "train"}
+{"query": "поміняв роутер і пропав інет шо робити", "section_id": "cabinet#s5", "split": "train"}
+{"query": "Як самостійно оновити прив'язку MAC-адреси нового пристрою через налаштування профілю?", "section_id": "cabinet#s5", "split": "train"}
+{"query": "Як забезпечити надійний захист облікового запису від несанкціонованого доступу третіх осіб?", "section_id": "cabinet#s6", "split": "train"}
+{"query": "як додати другий договір в додаток шоб не вводити все заново", "section_id": "cabinet#s6", "split": "train"}
+{"query": "помилка логіна в додатку шо робити", "section_id": "cabinet#s7", "split": "train"}
+{"query": "Які кроки необхідно виконати у випадку повної недоступності веб-інтерфейсу керування послугами?", "section_id": "cabinet#s7", "split": "train"}
+{"query": "не відкривається сайт провайдера", "section_id": "cabinet#s7", "split": "train"}
+{"query": "вибиває помилку шо невірний логін хоча вводжу правильно", "section_id": "cabinet#s7", "split": "train"}
+{"query": "перевірити покриття за адресою", "section_id": "conn_application#s1", "split": "train"}
+{"query": "як узнать чи є ваш інет в моєму домі", "section_id": "conn_application#s1", "split": "train"}
+{"query": "ми з сусідами хочемо підключитись бо у нас нема вашого кабелю шо робити", "section_id": "conn_application#s1", "split": "train"}
+{"query": "хочу провести інтернет дома, куди дзвонити", "section_id": "conn_application#s2", "split": "val"}
+{"query": "чи можна укласти договір без паспорта", "section_id": "conn_application#s3", "split": "train"}
+{"query": "орендую квартиру, чи можу підключити інет", "section_id": "conn_application#s3", "split": "val"}
+{"query": "папір чи дія при підписанні", "section_id": "conn_application#s3", "split": "train"}
+{"query": "як проходить підключення інету в квартирі", "section_id": "conn_application#s4", "split": "train"}
+{"query": "скільки триває прокладання кабелю", "section_id": "conn_application#s4", "split": "val"}
+{"query": "що дають після встановлення інтернету", "section_id": "conn_application#s4", "split": "train"}
+{"query": "мене не буде вдома коли прийдуть монтажники", "section_id": "conn_application#s5", "split": "val"}
+{"query": "перенести візит майстрів", "section_id": "conn_application#s5", "split": "train"}
+{"query": "хочемо провести інтернет на весь підїзд з сусідами куди писати", "section_id": "conn_application#s6", "split": "train"}
+{"query": "Порядок подачі колективної заявки на підключення послуг доступу до мережі інтернет для мешканців багатоквартирних будинків", "section_id": "conn_application#s6", "split": "train"}
+{"query": "якщо ми з сусідами підпишемо бумагу чи треба за це платити зразу", "section_id": "conn_application#s6", "split": "train"}
+{"query": "підготовка приватного будинку до проведення інтернету", "section_id": "conn_application#s7", "split": "train"}
+{"query": "Вимоги до підготовки об'єкта індивідуальної забудови до монтажних робіт", "section_id": "conn_application#s7", "split": "train"}
+{"query": "як краще завести кабель у хату і чим тягнути під землею", "section_id": "conn_application#s7", "split": "train"}
+{"query": "шо готувати якщо живу в селі і хочу підключити ваші послуги", "section_id": "conn_application#s7", "split": "train"}
+{"query": "термінал onu gpon", "section_id": "conn_equipment#s1", "split": "train"}
+{"query": "скільки коштує оптичний модем і чи можна його забрати собі", "section_id": "conn_equipment#s1", "split": "train"}
+{"query": "Умови надання та придбання абонентського оптичного термінала ONU", "section_id": "conn_equipment#s1", "split": "train"}
+{"query": "чи можна принести свій роутер чи модем щоб підключити оптику", "section_id": "conn_equipment#s1", "split": "val"}
+{"query": "ви даєте цю маленьку коробочку для світла безкоштовно чи треба платити за оренду", "section_id": "conn_equipment#s1", "split": "train"}
+{"query": "Вартість та умови оренди й продажу бездротового мережевого обладнання", "section_id": "conn_equipment#s2", "split": "val"}
+{"query": "що буде якщо орендований маршрутизатор зламається просто так", "section_id": "conn_equipment#s2", "split": "train"}
+{"query": "власний роутер", "section_id": "conn_equipment#s3", "split": "train"}
+{"query": "чи можна поставити свій маршрутизатор", "section_id": "conn_equipment#s3", "split": "train"}
+{"query": "мій роутер підійде для тарифу 1 гігабіт", "section_id": "conn_equipment#s3", "split": "train"}
+{"query": "нетлайн не гарантує роботу мого маршрутизатора", "section_id": "conn_equipment#s3", "split": "train"}
+{"query": "fttb без onu", "section_id": "conn_equipment#s4", "split": "train"}
+{"query": "куда втикати кабель якщо немає ону термінала", "section_id": "conn_equipment#s4", "split": "train"}
+{"query": "розпізнати чи потрібна онушка", "section_id": "conn_equipment#s4", "split": "train"}
+{"query": "оптичний кабель", "section_id": "conn_equipment#s5", "split": "train"}
+{"query": "перегнувся провід що робити", "section_id": "conn_equipment#s5", "split": "train"}
+{"query": "як правильно поводитися з оптокою", "section_id": "conn_equipment#s5", "split": "val"}
+{"query": "не можна дивитися в конектор ону", "section_id": "conn_equipment#s5", "split": "train"}
+{"query": "індикатори на роутері та правильне розташування", "section_id": "conn_equipment#s6", "split": "train"}
+{"query": "чи можна ховати термінал в шкаф", "section_id": "conn_equipment#s6", "split": "train"}
+{"query": "як підготувати місце для монтажників інтернет", "section_id": "conn_equipment#s6", "split": "train"}
+{"query": "зберегти коробку та документи від роутера", "section_id": "conn_equipment#s6", "split": "train"}
+{"query": "старий роутер не тягне швидкість", "section_id": "conn_equipment#s7", "split": "train"}
+{"query": "Які існують ознаки застарілого обладнання та критерії вибору нового маршрутизатора?", "section_id": "conn_equipment#s7", "split": "train"}
+{"query": "як скинути настройки роутера перед продажем", "section_id": "conn_equipment#s7", "split": "train"}
+{"query": "чому зависає вайфай коли багато пристроїв підключено", "section_id": "conn_equipment#s7", "split": "train"}
+{"query": "Коли прийдуть майстри встановлювати мережу в приватний будинок?", "section_id": "conn_terms#s1", "split": "val"}
+{"query": "Чи діють акційні пропозиції при укладанні договору на рік?", "section_id": "conn_terms#s2", "split": "train"}
+{"query": "Яка вартість проведення оптоволокна в приватний сектор і чи є ліміт на довжину дроту?", "section_id": "conn_terms#s3", "split": "train"}
+{"query": "коли спишуть перші гроші за інтернет?", "section_id": "conn_terms#s4", "split": "train"}
+{"query": "З якого моменту нараховується щомісячна плата?", "section_id": "conn_terms#s4", "split": "val"}
+{"query": "оплата за обладнання і монтаж", "section_id": "conn_terms#s4", "split": "train"}
+{"query": "повернення грошей", "section_id": "conn_terms#s5", "split": "val"}
+{"query": "що робити якщо неможливо підключити інтернет", "section_id": "conn_terms#s5", "split": "train"}
+{"query": "як забрати аванс якщо техніки сказали що підключення неможливе", "section_id": "conn_terms#s5", "split": "train"}
+{"query": "куди писати заяву на повернення грошей за неподключений інтернет", "section_id": "conn_terms#s5", "split": "train"}
+{"query": "що потрібно для монтажу в будинку", "section_id": "conn_terms#s6", "split": "train"}
+{"query": "доступ до щитка на поверсі ключі", "section_id": "conn_terms#s6", "split": "train"}
+{"query": "чи прийдуть монтажники в дощ чи грозу", "section_id": "conn_terms#s6", "split": "train"}
+{"query": "як переписати інтернет на нового власника квартири", "section_id": "contract_changes#s1", "split": "val"}
+{"query": "зміна абонента в договорі", "section_id": "contract_changes#s1", "split": "val"}
+{"query": "переоформлення особового рахунку у зв'язку зі смертю", "section_id": "contract_changes#s1", "split": "train"}
+{"query": "зміна адреси підключення", "section_id": "contract_changes#s2", "split": "train"}
+{"query": "Оформлення переїзду на іншу адресу в межах мережі оператора", "section_id": "contract_changes#s2", "split": "train"}
+{"query": "тимчасове відключення інтернету на час відпустки", "section_id": "contract_changes#s3", "split": "train"}
+{"query": "як зупинити нарахування абонплати коли їду", "section_id": "contract_changes#s3", "split": "train"}
+{"query": "Чи можна призупинити інтернет якщо є борг", "section_id": "contract_changes#s3", "split": "train"}
+{"query": "дострокове увімкнення інтернету після заморозки", "section_id": "contract_changes#s4", "split": "train"}
+{"query": "як скасувати призупинення послуг раніше строку", "section_id": "contract_changes#s4", "split": "val"}
+{"query": "активація інтернету до кінця терміну паузи", "section_id": "contract_changes#s4", "split": "train"}
+{"query": "кнопка відновити в кабінеті", "section_id": "contract_changes#s4", "split": "train"}
+{"query": "зміна номера телефону в особистому кабінеті", "section_id": "contract_changes#s5", "split": "train"}
+{"query": "як поміняти прізвище в договорі після одруження", "section_id": "contract_changes#s5", "split": "train"}
+{"query": "оновити пошту та контакти власника", "section_id": "contract_changes#s5", "split": "val"}
+{"query": "старий номер недоступний як оновити дані", "section_id": "contract_changes#s5", "split": "val"}
+{"query": "не приходять сповіщення від провайдера чому", "section_id": "contract_changes#s5", "split": "train"}
+{"query": "оренда квартири інтернет договір", "section_id": "contract_changes#s6", "split": "train"}
+{"query": "я знімаю хату, чи можу я переписати інет на себе шоб не платити за чужі борги?", "section_id": "contract_changes#s6", "split": "train"}
+{"query": "Щодо порядку переоформлення абонентського договору при оренді житлового приміщення.", "section_id": "contract_changes#s6", "split": "val"}
+{"query": "з'їжджаю з орендованої квартири що робити з вайфаєм", "section_id": "contract_changes#s6", "split": "train"}
+{"query": "хто має платити за інет якщо я квартирант", "section_id": "contract_changes#s6", "split": "train"}
+{"query": "як отключити інтернєт навсегда шо треба", "section_id": "contract_termination#s1", "split": "train"}
+{"query": "Порядок припинення надання послуг зв'язку та подання відповідної заяви.", "section_id": "contract_termination#s1", "split": "val"}
+{"query": "як забрати заяву на відключення або відмовитись від послуг по телефону", "section_id": "contract_termination#s1", "split": "val"}
+{"query": "повернення залишку коштів", "section_id": "contract_termination#s2", "split": "train"}
+{"query": "як забрать останні гроші з рахунку коли відключився", "section_id": "contract_termination#s2", "split": "train"}
+{"query": "Інформація про порядок повернення невикористаних грошових коштів з особового рахунку.", "section_id": "contract_termination#s2", "split": "train"}
+{"query": "чи вернумуть мені бонусні гривні на картку при закритті договору", "section_id": "contract_termination#s2", "split": "train"}
+{"query": "повернення обладнання", "section_id": "contract_termination#s3", "split": "train"}
+{"query": "куда здать роутер і термінал після того як отключили інет", "section_id": "contract_termination#s3", "split": "train"}
+{"query": "Правила та терміни повернення орендованих технічних пристроїв компанії.", "section_id": "contract_termination#s3", "split": "train"}
+{"query": "скільки штраф якщо не повернув їхню коробочку (онушку)", "section_id": "contract_termination#s3", "split": "train"}
+{"query": "що треба здавати назад в офіс коли відмовляєшся від послуг", "section_id": "contract_termination#s3", "split": "train"}
+{"query": "дострокове розірвання акції", "section_id": "contract_termination#s4", "split": "val"}
+{"query": "Штрафні санкції при припиненні акційного обслуговування до закінчення річного терміну", "section_id": "contract_termination#s4", "split": "train"}
+{"query": "я підключався за акцією на рік але хочу відмовитися раніше", "section_id": "contract_termination#s4", "split": "train"}
+{"query": "чи треба платити пеню якщо розриваю договір через переїзд у місце де немає провайдера", "section_id": "contract_termination#s4", "split": "train"}
+{"query": "як закрити інтернет", "section_id": "contract_termination#s5", "split": "train"}
+{"query": "що треба зробити перед тим як відключитися від мережі", "section_id": "contract_termination#s5", "split": "train"}
+{"query": "Порядок дій абонента при остаточному припиненні договірних відносин з оператором зв'язку", "section_id": "contract_termination#s5", "split": "train"}
+{"query": "як правильно забрати свої гроші і віддати роутер", "section_id": "contract_termination#s5", "split": "train"}
+{"query": "забув вимкнути автоплатіж коли відключив інтернет що робити", "section_id": "contract_termination#s5", "split": "train"}
+{"query": "не працює тв", "section_id": "diag_iptv#s1", "split": "train"}
+{"query": "Перевірка активності тарифного плану IPTV та стану особового рахунку", "section_id": "diag_iptv#s1", "split": "train"}
+{"query": "на телевізорі пропало телебачення шо робити", "section_id": "diag_iptv#s1", "split": "train"}
+{"query": "не грузяться канали але інтернет є", "section_id": "diag_iptv#s1", "split": "train"}
+{"query": "глазет телевізор", "section_id": "diag_iptv#s2", "split": "val"}
+{"query": "чому тормозить iptv", "section_id": "diag_iptv#s2", "split": "train"}
+{"query": "Усунення затримок та буферизації при перегляді цифрового телебачення", "section_id": "diag_iptv#s2", "split": "train"}
+{"query": "не включається телік апп не паше", "section_id": "diag_iptv#s3", "split": "train"}
+{"query": "ошибка при вході в netline tv", "section_id": "diag_iptv#s3", "split": "train"}
+{"query": "помилка авторизації через час на телевізорі", "section_id": "diag_iptv#s3", "split": "train"}
+{"query": "багато підключених екранів ліміт перевищено", "section_id": "diag_iptv#s4", "split": "train"}
+{"query": "як відключити зайвий гаджет в кабінеті", "section_id": "diag_iptv#s4", "split": "train"}
+{"query": "пише що забагато пристроїв дивиться iptv", "section_id": "diag_iptv#s4", "split": "train"}
+{"query": "чужий пристрій в особистому кабінеті телебачення", "section_id": "diag_iptv#s4", "split": "train"}
+{"query": "змінити пароль і прибрати зайві екрани", "section_id": "diag_iptv#s4", "split": "train"}
+{"query": "пропав звук на деяких каналах", "section_id": "diag_iptv#s5", "split": "train"}
+{"query": "немає аудіо на одному телеканалі", "section_id": "diag_iptv#s5", "split": "train"}
+{"query": "як змінити звукову доріжку в плеєрі", "section_id": "diag_iptv#s5", "split": "train"}
+{"query": "зникли канали з пакета", "section_id": "diag_iptv#s5", "split": "train"}
+{"query": "пропав звук на тв що робити", "section_id": "diag_iptv#s5", "split": "val"}
+{"query": "чорний екран є звук hdmi", "section_id": "diag_iptv#s6", "split": "train"}
+{"query": "гальмує додаток після оновлення", "section_id": "diag_iptv#s6", "split": "train"}
+{"query": "як почистити кеш на приставці", "section_id": "diag_iptv#s6", "split": "train"}
+{"query": "розсинхрон звуку і картинки", "section_id": "diag_iptv#s6", "split": "val"}
+{"query": "мало пам'яті на телевізорі вилітає програми", "section_id": "diag_iptv#s6", "split": "train"}
+{"query": "чому інтернет швидкий по дроту а по вайфаю тупить", "section_id": "diag_low_speed#s1", "split": "train"}
+{"query": "вимірювання швидкості з'єднання по кабелю", "section_id": "diag_low_speed#s1", "split": "train"}
+{"query": "швидкість падає якщо включений вайфай", "section_id": "diag_low_speed#s1", "split": "train"}
+{"query": "обмеження швидкості до 100 мбіт/с", "section_id": "diag_low_speed#s2", "split": "train"}
+{"query": "як настроїти сетеву карту на гігабіт", "section_id": "diag_low_speed#s2", "split": "train"}
+{"query": "кабель дає тільки сто мегабіт що робити", "section_id": "diag_low_speed#s2", "split": "train"}
+{"query": "показує 94 мбіт на тарифі триста мбіт", "section_id": "diag_low_speed#s2", "split": "train"}
+{"query": "маленька швидкість по вайфай", "section_id": "diag_low_speed#s3", "split": "train"}
+{"query": "як перейти на 5 ггц", "section_id": "diag_low_speed#s3", "split": "train"}
+{"query": "чому телефон не тягне гігабітний інтернет", "section_id": "diag_low_speed#s3", "split": "train"}
+{"query": "як змінити канал на роутері щоб краще робило", "section_id": "diag_low_speed#s3", "split": "train"}
+{"query": "багато пристроїв підключено до роутера і тормозить інет", "section_id": "diag_low_speed#s3", "split": "val"}
+{"query": "інтернет паждає вечором кожен день", "section_id": "diag_low_speed#s4", "split": "train"}
+{"query": "чому тормозить тільки ютуб або один сайт", "section_id": "diag_low_speed#s4", "split": "train"}
+{"query": "повільний інтернет по вечорах куди дзвонити", "section_id": "diag_low_speed#s4", "split": "train"}
+{"query": "зробити завіри швидкості для заявки", "section_id": "diag_low_speed#s4", "split": "val"}
+{"query": "як перевірити загрузку лінії ввечері", "section_id": "diag_low_speed#s4", "split": "train"}
+{"query": "мені кажуть, шо викликати техніка платно, якщо мій роутер глючить, це правда?", "section_id": "diag_low_speed#s5", "split": "train"}
+{"query": "скорость менша норми шо робити коли кликати спеціаліста", "section_id": "diag_low_speed#s5", "split": "val"}
+{"query": "як правильно написати в підтримку про тормози в інеті", "section_id": "diag_low_speed#s6", "split": "val"}
+{"query": "шо писати оператору щоб швидше подивилися чого тормозить", "section_id": "diag_low_speed#s6", "split": "train"}
+{"query": "Які деталі та дані потрібно надати технічній підтримці для прискорення вирішення проблеми з повільним інтернетом?", "section_id": "diag_low_speed#s6", "split": "train"}
+{"query": "скріншоти спідтеста потрібні для заявки", "section_id": "diag_low_speed#s6", "split": "train"}
+{"query": "Як детально описати проблему зі швидкістю, щоб техпідтримка змогла знайти причину віддалено без виїзду майстра?", "section_id": "diag_low_speed#s6", "split": "train"}
+{"query": "чого пропав інет баланс плюсовий", "section_id": "diag_no_internet#s1", "split": "train"}
+{"query": "Як перевірити поточний баланс та статус особового рахунку для відновлення доступу до мережі?", "section_id": "diag_no_internet#s1", "split": "train"}
+{"query": "нема інтернету але гроші на рахунку є шо за фігня", "section_id": "diag_no_internet#s1", "split": "train"}
+{"query": "Які існують способи самостійної перевірки стану рахунку та зняття добровільного блокування в кабінеті користувача?", "section_id": "diag_no_internet#s1", "split": "val"}
+{"query": "де дивитися чи є аварія в будинку", "section_id": "diag_no_internet#s2", "split": "train"}
+{"query": "чи є світло і інет на стовбах", "section_id": "diag_no_internet#s2", "split": "train"}
+{"query": "Куди звертатися для перевірки інформації про можливі аварійні відключення чи планові технічні роботи на лінії?", "section_id": "diag_no_internet#s2", "split": "train"}
+{"query": "обрив кабелю чи масовий гаплик в районі", "section_id": "diag_no_internet#s2", "split": "train"}
+{"query": "Які є офіційні джерела для перевірки статусу мережі та наявності аварій у моєму населеному пункті?", "section_id": "diag_no_internet#s2", "split": "train"}
+{"query": "де дивитися лампочки на роутері", "section_id": "diag_no_internet#s3", "split": "train"}
+{"query": "перевірка індикаторів та живлення роутера", "section_id": "diag_no_internet#s3", "split": "train"}
+{"query": "що означає червоний індикатор на коробочці", "section_id": "diag_no_internet#s3", "split": "train"}
+{"query": "як перевірити оптичний кабель та стан пристрою", "section_id": "diag_no_internet#s3", "split": "train"}
+{"query": "перезагрузка оборудования не помогает", "section_id": "diag_no_internet#s4", "split": "train"}
+{"query": "скільки часу треба чекати після перезавантаження інтернет-обладнання", "section_id": "diag_no_internet#s4", "split": "train"}
+{"query": "порядок включения ону и роутера в розетку", "section_id": "diag_no_internet#s4", "split": "train"}
+{"query": "перевірка кабелів зв'язку та роз'ємів", "section_id": "diag_no_internet#s4", "split": "train"}
+{"query": "проблема с роутером или провайдером", "section_id": "diag_no_internet#s5", "split": "train"}
+{"query": "нет интернета напрямую тоже куда звонить", "section_id": "diag_no_internet#s5", "split": "train"}
+{"query": "вайфай працює на телефоні але не на ноуті", "section_id": "diag_no_internet#s6", "split": "train"}
+{"query": "пропал інтернет тільки на одному пристрої", "section_id": "diag_no_internet#s6", "split": "train"}
+{"query": "як налаштувати мережевий адаптер і dns", "section_id": "diag_no_internet#s6", "split": "train"}
+{"query": "не грузит один сайт а остальные работают", "section_id": "diag_no_internet#s6", "split": "train"}
+{"query": "почему домашний интернет пропал на всех гаджетах кроме одного", "section_id": "diag_no_internet#s6", "split": "train"}
+{"query": "як мають світитися лампочки на ону", "section_id": "diag_onu#s1", "split": "val"}
+{"query": "все працює але нема інету індикатори", "section_id": "diag_onu#s1", "split": "train"}
+{"query": "нормальна робота терминала", "section_id": "diag_onu#s1", "split": "train"}
+{"query": "показаники лампочок ону", "section_id": "diag_onu#s1", "split": "train"}
+{"query": "чому горять лампочки пвр і пон", "section_id": "diag_onu#s1", "split": "train"}
+{"query": "що значить los червоним", "section_id": "diag_onu#s2", "split": "train"}
+{"query": "пропав інтернет моргає червона лампочка", "section_id": "diag_onu#s2", "split": "train"}
+{"query": "поламався оптичний кабель інтернету", "section_id": "diag_onu#s2", "split": "val"}
+{"query": "погано світиться los на терміналі", "section_id": "diag_onu#s2", "split": "train"}
+{"query": "блимає пон на ону", "section_id": "diag_onu#s3", "split": "train"}
+{"query": "зелена лампочка пон блимає інтернету нема", "section_id": "diag_onu#s3", "split": "train"}
+{"query": "пон не стає постійним", "section_id": "diag_onu#s3", "split": "train"}
+{"query": "треба зареєструвати новий ону термінал", "section_id": "diag_onu#s3", "split": "train"}
+{"query": "не світиться power на ону", "section_id": "diag_onu#s4", "split": "train"}
+{"query": "термінал не вмикається в розетку", "section_id": "diag_onu#s4", "split": "train"}
+{"query": "не горить лампочка лан на модемі", "section_id": "diag_onu#s4", "split": "train"}
+{"query": "згорів блок живлення ону", "section_id": "diag_onu#s4", "split": "train"}
+{"query": "куди вставляти кабель в ону термінал", "section_id": "diag_onu#s4", "split": "train"}
+{"query": "нажав ресет на ону пропадав інтернет шо робити", "section_id": "diag_onu#s5", "split": "val"}
+{"query": "Чи можна самостійно натискати кнопку скидання на оптичному терміналі?", "section_id": "diag_onu#s5", "split": "train"}
+{"query": "збилися настройки на модемі після кнопки reset", "section_id": "diag_onu#s5", "split": "val"}
+{"query": "просто вимкнути з розетки термінал це нормально чи треба ресет", "section_id": "diag_onu#s5", "split": "val"}
+{"query": "що сказати оператору про лампочки на ону", "section_id": "diag_onu#s6", "split": "train"}
+{"query": "кіт погриз дріт до інтернету що робити", "section_id": "diag_onu#s6", "split": "train"}
+{"query": "Яка інформація необхідна технічній підтримці для діагностики несправностей оптичної лінії зв'язку?", "section_id": "diag_onu#s6", "split": "val"}
+{"query": "перебився кабель оптоволокна чи можна його скрутити ізолентою", "section_id": "diag_onu#s6", "split": "train"}
+{"query": "Які попередні кроки необхідні для коректного вимірювання пропускної здатності інтернет-каналу?", "section_id": "diag_speedtest#s1", "split": "train"}
+{"query": "треба вимкнути торенти перед тим як міряти швидкість?", "section_id": "diag_speedtest#s1", "split": "val"}
+{"query": "як користуватися спідтестом для перевірки", "section_id": "diag_speedtest#s2", "split": "val"}
+{"query": "який сервіс вибирати в speedtest net", "section_id": "diag_speedtest#s2", "split": "val"}
+{"query": "роутер швидкий а сайт показує мало бо браузер старий", "section_id": "diag_speedtest#s2", "split": "train"}
+{"query": "скільки разів треба робити замір швидкості", "section_id": "diag_speedtest#s2", "split": "train"}
+{"query": "маленький пінг до києва це скільки", "section_id": "diag_speedtest#s3", "split": "val"}
+{"query": "у меня скорость по проводу чуть ниже тарифной это нормально", "section_id": "diag_speedtest#s3", "split": "train"}
+{"query": "різниця між мегабітами та мегабайтами", "section_id": "diag_speedtest#s4", "split": "train"}
+{"query": "почему скорость скачивания в стиме меньше тарифной", "section_id": "diag_speedtest#s4", "split": "train"}
+{"query": "перевести мбіт в мб", "section_id": "diag_speedtest#s4", "split": "train"}
+{"query": "як рахується швидкість завантаження в байтах", "section_id": "diag_speedtest#s4", "split": "val"}
+{"query": "почему тесты скорости везде разные", "section_id": "diag_speedtest#s5", "split": "val"}
+{"query": "що важливіше для ігор пінг чи мегабіти", "section_id": "diag_speedtest#s5", "split": "train"}
+{"query": "як зафіксувати результати тесту для техпідтримки", "section_id": "diag_speedtest#s6", "split": "train"}
+{"query": "що потрібно для створення заявки про низьку швидкість", "section_id": "diag_speedtest#s6", "split": "train"}
+{"query": "как правильно скинуть замеры скорости провайдеру", "section_id": "diag_speedtest#s6", "split": "val"}
+{"query": "скриншот чи посилання на тест швидкості", "section_id": "diag_speedtest#s6", "split": "train"}
+{"query": "пропадає вайфай як поняти чому", "section_id": "diag_wifi_drops#s1", "split": "train"}
+{"query": "значок без доступу до інтернету але вайфай світиться", "section_id": "diag_wifi_drops#s1", "split": "train"}
+{"query": "що робити якщо телефон відключається від вайфая повністю", "section_id": "diag_wifi_drops#s1", "split": "train"}
+{"query": "як дізнатися чи проблема в роутері чи в кабелі", "section_id": "diag_wifi_drops#s1", "split": "train"}
+{"query": "пропадає інтернет на всіх пристроях одночасно", "section_id": "diag_wifi_drops#s2", "split": "train"}
+{"query": "як переналаштувати вайфай на планшеті", "section_id": "diag_wifi_drops#s2", "split": "train"}
+{"query": "постійно обривається зв'язок з роутером на одному гаджеті", "section_id": "diag_wifi_drops#s2", "split": "train"}
+{"query": "роутер гарячий і сам перезавантажується", "section_id": "diag_wifi_drops#s3", "split": "train"}
+{"query": "мигають лампочки на маршрутизаторі", "section_id": "diag_wifi_drops#s3", "split": "train"}
+{"query": "чому роутер вимикається сам по собі", "section_id": "diag_wifi_drops#s3", "split": "train"}
+{"query": "проблема з блоком живлення роутера", "section_id": "diag_wifi_drops#s3", "split": "val"}
+{"query": "поганий вайфай в квартирі через сусідів", "section_id": "diag_wifi_drops#s4", "split": "train"}
+{"query": "роутер старий і постійно глючить", "section_id": "diag_wifi_drops#s4", "split": "val"}
+{"query": "як роз'єднати мережі 2.4 і 5 ггц", "section_id": "diag_wifi_drops#s4", "split": "train"}
+{"query": "обриви зв'язку через завантаженість каналів", "section_id": "diag_wifi_drops#s4", "split": "train"}
+{"query": "слабкий сигнал у дальній кімнаті", "section_id": "diag_wifi_drops#s5", "split": "train"}
+{"query": "не ловить вайфай на кухні що робити", "section_id": "diag_wifi_drops#s5", "split": "train"}
+{"query": "погано працює wifi через стіни", "section_id": "diag_wifi_drops#s5", "split": "train"}
+{"query": "репітер чи точка доступу для дому", "section_id": "diag_wifi_drops#s5", "split": "train"}
+{"query": "пропадає wifi періодично як перевірити", "section_id": "diag_wifi_drops#s6", "split": "train"}
+{"query": "що казати в підтримку коли обривається зв'язок", "section_id": "diag_wifi_drops#s6", "split": "train"}
+{"query": "помилки під час діагностики мережі", "section_id": "diag_wifi_drops#s6", "split": "train"}
+{"query": "роутер періодично втрачає інтернет", "section_id": "diag_wifi_drops#s6", "split": "train"}
+{"query": "ціни на домашнє телебачення", "section_id": "iptv_packages#s1", "split": "train"}
+{"query": "тарифні плани iptv netline", "section_id": "iptv_packages#s1", "split": "train"}
+{"query": "скільки коштує базовий пакет каналів", "section_id": "iptv_packages#s1", "split": "train"}
+{"query": "як списується абонплата за тб", "section_id": "iptv_packages#s1", "split": "train"}
+{"query": "що показують в оптимальному пакеті тб", "section_id": "iptv_packages#s2", "split": "train"}
+{"query": "чи є hd канали в netline", "section_id": "iptv_packages#s2", "split": "train"}
+{"query": "де подивитися повний список телеканалів", "section_id": "iptv_packages#s2", "split": "train"}
+{"query": "які спортивні канали є в преміум", "section_id": "iptv_packages#s2", "split": "val"}
+{"query": "склад пакета тб базовий", "section_id": "iptv_packages#s2", "split": "val"}
+{"query": "архів телебачення", "section_id": "iptv_packages#s3", "split": "train"}
+{"query": "як перемотати назад тв", "section_id": "iptv_packages#s3", "split": "val"}
+{"query": "почему на некоторых каналах нет архива передач", "section_id": "iptv_packages#s3", "split": "val"}
+{"query": "чи можна поставити ефір на паузу", "section_id": "iptv_packages#s3", "split": "train"}
+{"query": "змінити тариф телебачення на дорожчий", "section_id": "iptv_packages#s4", "split": "val"}
+{"query": "оплата за телебачення при підключенні в середині місяця", "section_id": "iptv_packages#s4", "split": "train"}
+{"query": "чи можна купити ваше iptv без підключення домашнього інтернету", "section_id": "iptv_packages#s4", "split": "train"}
+{"query": "вимоги до мережі для iptv", "section_id": "iptv_packages#s5", "split": "train"}
+{"query": "збережуться ли настройки после переустановки приложения", "section_id": "iptv_packages#s6", "split": "train"}
+{"query": "чи списуються гроші за тв під час відпустки", "section_id": "iptv_packages#s6", "split": "val"}
+{"query": "зміна списку каналів", "section_id": "iptv_packages#s6", "split": "train"}
+{"query": "чи пропадуть мої улюблені канали якщо змінити телевізор", "section_id": "iptv_packages#s6", "split": "train"}
+{"query": "як підключити смарт тв самсунг", "section_id": "iptv_setup#s1", "split": "val"}
+{"query": "куда вводить код активации тв", "section_id": "iptv_setup#s1", "split": "train"}
+{"query": "настройка iptv samsung", "section_id": "iptv_setup#s1", "split": "train"}
+{"query": "який код треба ввести в особистому кабінеті для телевізора", "section_id": "iptv_setup#s1", "split": "train"}
+{"query": "NetLine TV на android tv", "section_id": "iptv_setup#s2", "split": "train"}
+{"query": "як зайти в приложуху на андроїд приставці", "section_id": "iptv_setup#s2", "split": "train"}
+{"query": "робота сервісу на станах приставках", "section_id": "iptv_setup#s2", "split": "train"}
+{"query": "вхід в iptv за номером договору", "section_id": "iptv_setup#s2", "split": "train"}
+{"query": "мінімальна версія андроїд для телебачення", "section_id": "iptv_setup#s2", "split": "train"}
+{"query": "дивітсья телебачення в браузері", "section_id": "iptv_setup#s3", "split": "train"}
+{"query": "додаток для айфонанетлайн тв", "section_id": "iptv_setup#s3", "split": "train"}
+{"query": "сайт для перегляду тв на ПК", "section_id": "iptv_setup#s3", "split": "train"}
+{"query": "який браузер краще для iptv", "section_id": "iptv_setup#s3", "split": "val"}
+{"query": "як дивитися каналів на планшеті", "section_id": "iptv_setup#s3", "split": "train"}
+{"query": "скільки екранів можна дивитися одночасно", "section_id": "iptv_setup#s4", "split": "train"}
+{"query": "ліміт на підключення пристроїв iptv", "section_id": "iptv_setup#s4", "split": "train"}
+{"query": "як очистити список пристроїв для телебачення", "section_id": "iptv_setup#s4", "split": "val"}
+{"query": "батьківський контроль", "section_id": "iptv_setup#s5", "split": "train"}
+{"query": "забув пін код на телік", "section_id": "iptv_setup#s5", "split": "train"}
+{"query": "Як обмежити канали для дитини?", "section_id": "iptv_setup#s5", "split": "train"}
+{"query": "сховати дорослі канали", "section_id": "iptv_setup#s5", "split": "train"}
+{"query": "перший запуск смарт тв", "section_id": "iptv_setup#s6", "split": "train"}
+{"query": "погано йде картинка на тв", "section_id": "iptv_setup#s6", "split": "train"}
+{"query": "як додати канал в улюблені", "section_id": "iptv_setup#s6", "split": "train"}
+{"query": "як заказати ремонтника по інету", "section_id": "master_visit#s1", "split": "train"}
+{"query": "Створити заявку на виїзд спеціаліста", "section_id": "master_visit#s1", "split": "train"}
+{"query": "пропало і все, кого звати", "section_id": "master_visit#s1", "split": "train"}
+{"query": "графік роботи ремонтників", "section_id": "master_visit#s2", "split": "train"}
+{"query": "чи працюють майстри у вихідні", "section_id": "master_visit#s2", "split": "train"}
+{"query": "перенести візит спеца", "section_id": "master_visit#s2", "split": "train"}
+{"query": "коли виїзд майстра бесплатний", "section_id": "master_visit#s3", "split": "train"}
+{"query": "Чи доведеться платити за прихід спеца, якщо проблема з вашого боку дроту?", "section_id": "master_visit#s3", "split": "train"}
+{"query": "У яких випадках послуги майстра з виїзду надаються безкоштовно?", "section_id": "master_visit#s3", "split": "train"}
+{"query": "нетлайн поламався інтернет майстер безкоштовно прийде", "section_id": "master_visit#s3", "split": "train"}
+{"query": "Безкоштовний виїзд техпідтримки", "section_id": "master_visit#s3", "split": "train"}
+{"query": "якщо поламався мій власний маршрутизатор скільки братимуть грошей", "section_id": "master_visit#s4", "split": "train"}
+{"query": "Цінова політика на додаткові послуги та усунення несправностей у квартирі абонента", "section_id": "master_visit#s4", "split": "train"}
+{"query": "шо треба щоб технік зробив інтернет", "section_id": "master_visit#s5", "split": "train"}
+{"query": "Підготовка приміщення та обладнання до візиту сервісного фахівця", "section_id": "master_visit#s5", "split": "val"}
+{"query": "що робити якщо майстер просить готівку", "section_id": "master_visit#s6", "split": "val"}
+{"query": "чи треба підписувати акт якщо інтернет не працює", "section_id": "master_visit#s6", "split": "train"}
+{"query": "Правила завершення візиту та перевірки виконаних робіт технічним фахівцем", "section_id": "master_visit#s6", "split": "train"}
+{"query": "де дивитись чи є світло і інтернет", "section_id": "outages#s1", "split": "train"}
+{"query": "почему нет интернета авария в районе", "section_id": "outages#s1", "split": "train"}
+{"query": "чи треба залишати заявку якщо пропав інтернет на вулиці", "section_id": "outages#s1", "split": "train"}
+{"query": "через сколько чинят обрыв кабеля", "section_id": "outages#s2", "split": "train"}
+{"query": "скільки чекати аварійну бригаду", "section_id": "outages#s2", "split": "train"}
+{"query": "поламався кабель коли полагодять світло і інет", "section_id": "outages#s2", "split": "train"}
+{"query": "будуть робітники щось ламати вночі", "section_id": "outages#s3", "split": "val"}
+{"query": "плановые отключения света и интернета когда", "section_id": "outages#s3", "split": "train"}
+{"query": "профілактика в мережі коли", "section_id": "outages#s3", "split": "train"}
+{"query": "вмикаю роутер після профілактики не працює інтернет що робити", "section_id": "outages#s3", "split": "train"}
+{"query": "як повернути гроші за непрацюючий інет", "section_id": "outages#s4", "split": "train"}
+{"query": "компенсация за отключение интернета", "section_id": "outages#s4", "split": "train"}
+{"query": "Яким є порядок та умови оформлення перерахунку абонентської плати?", "section_id": "outages#s4", "split": "train"}
+{"query": "куди писати заяву щоб зробили знижку якщо цілу добу не було інету", "section_id": "outages#s4", "split": "train"}
+{"query": "пропав зв'язок на два дні чи дадуть знижку на тариф", "section_id": "outages#s4", "split": "train"}
+{"query": "немає інтернету", "section_id": "outages#s5", "split": "train"}
+{"query": "пропав інет тіки в мене шо робити", "section_id": "outages#s5", "split": "train"}
+{"query": "Інформація щодо порядку оформлення заявки на виклик майстра у разі локальної несправності.", "section_id": "outages#s5", "split": "train"}
+{"query": "якщо поламався інтернет тільки в мене в квартирі", "section_id": "outages#s5", "split": "val"}
+{"query": "довга аварія що робити", "section_id": "outages#s6", "split": "train"}
+{"query": "довго немає інтернету світло є шо дєлать", "section_id": "outages#s6", "split": "train"}
+{"query": "Рекомендації абонентам під час тривалих масових аварій на магістральних мережах.", "section_id": "outages#s6", "split": "train"}
+{"query": "якщодовго нема інтернету і лінія не працює", "section_id": "outages#s6", "split": "val"}
+{"query": "як поняти аварія чи в мене проблема", "section_id": "outages#s7", "split": "train"}
+{"query": "як узнать чи це аварія чи в мене дома щось", "section_id": "outages#s7", "split": "train"}
+{"query": "Методи діагностики та визначення джерела несправності: на магістральній лінії чи в межах квартири.", "section_id": "outages#s7", "split": "train"}
+{"query": "пропав інтернет після того як прибрали чи це обрив кабелю чи щось серйозніше", "section_id": "outages#s7", "split": "val"}
+{"query": "коли списують гроші", "section_id": "pay_autopay#s1", "split": "train"}
+{"query": "Правила та строки списання щомісячної абонентської плати з особового рахунку.", "section_id": "pay_autopay#s1", "split": "train"}
+{"query": "в який день знімають гроші за тариф", "section_id": "pay_autopay#s1", "split": "train"}
+{"query": "куди тицьнуть шоби гроші самі знімалися", "section_id": "pay_autopay#s2", "split": "train"}
+{"query": "Інструкція з активації регулярних платежів за інтернет", "section_id": "pay_autopay#s2", "split": "train"}
+{"query": "автоплатіж налаштування", "section_id": "pay_autopay#s2", "split": "train"}
+{"query": "як відключити регулярні платежі", "section_id": "pay_autopay#s3", "split": "train"}
+{"query": "Заява на припинення дії послуги автоматичного списання коштів", "section_id": "pay_autopay#s3", "split": "train"}
+{"query": "як забрати картку щоб не списувало гроші само", "section_id": "pay_autopay#s3", "split": "train"}
+{"query": "баланс", "section_id": "pay_autopay#s4", "split": "train"}
+{"query": "Перевірка стану особового рахунку абонента", "section_id": "pay_autopay#s4", "split": "val"}
+{"query": "де дивитися чи є гроші на інеті", "section_id": "pay_autopay#s4", "split": "train"}
+{"query": "історія платежів за два роки", "section_id": "pay_autopay#s5", "split": "train"}
+{"query": "Запит на отримання виписки з особового рахунку та акт звірки", "section_id": "pay_autopay#s5", "split": "train"}
+{"query": "на балансі немає грошей на всі послуги чому", "section_id": "pay_autopay#s6", "split": "val"}
+{"query": "Забув поповнити рахунок учасно, як уникнути відключення?", "section_id": "pay_autopay#s6", "split": "train"}
+{"query": "що робити якщо я поміняв банківську карту", "section_id": "pay_autopay#s6", "split": "train"}
+{"query": "номер особового рахунку", "section_id": "pay_methods#s1", "split": "val"}
+{"query": "де знайти номер договору для оплати", "section_id": "pay_methods#s1", "split": "train"}
+{"query": "скільки цифр у номері рахунку", "section_id": "pay_methods#s1", "split": "train"}
+{"query": "як повернути гроші якщо надіслав на чужий рахунок", "section_id": "pay_methods#s1", "split": "val"}
+{"query": "сайт для оплати послуг", "section_id": "pay_methods#s2", "split": "train"}
+{"query": "поповнення карткою Visa або Mastercard", "section_id": "pay_methods#s2", "split": "train"}
+{"query": "де шукати провайдера в Айбоксі", "section_id": "pay_methods#s3", "split": "train"}
+{"query": "як заплатити через iban", "section_id": "pay_methods#s4", "split": "train"}
+{"query": "графік роботи каси в офісі", "section_id": "pay_methods#s4", "split": "train"}
+{"query": "переказ за реквізитами йде довго що робити", "section_id": "pay_methods#s4", "split": "val"}
+{"query": "якщо забув вказати номер договору в квитанції", "section_id": "pay_methods#s5", "split": "train"}
+{"query": "поповнити рахунок мами за її договором", "section_id": "pay_methods#s6", "split": "train"}
+{"query": "що буде з переплатою за інтернет", "section_id": "pay_methods#s6", "split": "train"}
+{"query": "як повернути зайві гроші на картку", "section_id": "pay_methods#s6", "split": "train"}
+{"query": "не проходить платіж з іноземної карти", "section_id": "pay_methods#s6", "split": "train"}
+{"query": "як платити за інтернет пенсіонерам які не мають смартфона", "section_id": "pay_methods#s7", "split": "train"}
+{"query": "настроїти автоплатіж для батьків", "section_id": "pay_methods#s7", "split": "train"}
+{"query": "як змінити номер куди приходять смс про оплату", "section_id": "pay_methods#s7", "split": "val"}
+{"query": "поповнення рахунку бабусі з мого додатку", "section_id": "pay_methods#s7", "split": "val"}
+{"query": "хто може керувати договором якщо плачу не я", "section_id": "pay_methods#s7", "split": "val"}
+{"query": "шо буде єслі не заплатити першого числа", "section_id": "pay_promised#s1", "split": "train"}
+{"query": "Порядок призупинення надання послуг зв'язку у зв'язку з наявністю заборгованості", "section_id": "pay_promised#s1", "split": "train"}
+{"query": "як включити інтернет в борг на пару днів", "section_id": "pay_promised#s2", "split": "train"}
+{"query": "Активувати тимчасовий кредит довіри для доступу до мережі", "section_id": "pay_promised#s2", "split": "train"}
+{"query": "забув поповнити рахунок, можна якось включити на кілька днів без грошей?", "section_id": "pay_promised#s2", "split": "train"}
+{"query": "як працює відстрочка платежу і де її нажати", "section_id": "pay_promised#s2", "split": "train"}
+{"query": "Порядок автоматичного відновлення доступу до мережі інтернет після погашення заборгованості", "section_id": "pay_promised#s3", "split": "train"}
+{"query": "Наслідки тривалого невиконання фінансових зобов'язань перед компанією", "section_id": "pay_promised#s4", "split": "train"}
+{"query": "мінусовий баланс інтернет", "section_id": "pay_promised#s5", "split": "train"}
+{"query": "шо робити якщо мінус на рахунку", "section_id": "pay_promised#s5", "split": "train"}
+{"query": "Як погасити заборгованість та відновити доступ до мережі інтернет", "section_id": "pay_promised#s5", "split": "train"}
+{"query": "заблокували за мінус на рахунку", "section_id": "pay_promised#s5", "split": "train"}
+{"query": "як включити довіру якщо нема грошей", "section_id": "pay_promised#s5", "split": "train"}
+{"query": "часткова оплата не включає інтернет", "section_id": "pay_promised#s6", "split": "train"}
+{"query": "що буде якщо не повністю погасити борг", "section_id": "pay_promised#s6", "split": "train"}
+{"query": "як не допускати заборгованості", "section_id": "pay_promised#s7", "split": "val"}
+{"query": "поставити паузу на інтернет на час відпустки", "section_id": "pay_promised#s7", "split": "train"}
+{"query": "планування бюджету на оплату інтернету", "section_id": "pay_promised#s7", "split": "train"}
+{"query": "попередження відключення за несплату", "section_id": "pay_promised#s7", "split": "train"}
+{"query": "телекомунікаційні послуги при блекауті", "section_id": "power_outage#s1", "split": "train"}
+{"query": "пошук зв'язку під час відключень світла", "section_id": "power_outage#s1", "split": "val"}
+{"query": "як підключити роутер до павербанка", "section_id": "power_outage#s2", "split": "train"}
+{"query": "шо треба щоб був інтєрон без свєта", "section_id": "power_outage#s2", "split": "train"}
+{"query": "Яким чином забезпечити живлення мережевого обладнання при відключенні світла?", "section_id": "power_outage#s2", "split": "train"}
+{"query": "немає електрики як включити вайфай через павербанк", "section_id": "power_outage#s2", "split": "train"}
+{"query": "які дроти і напруга потрібні для термінала і роутера", "section_id": "power_outage#s2", "split": "train"}
+{"query": "на скільки вистачить павербанка для роутера", "section_id": "power_outage#s3", "split": "train"}
+{"query": "Розрахунок часу автономної роботи обладнання від акумулятора", "section_id": "power_outage#s3", "split": "train"}
+{"query": "чи продає нетлайн упс для роутерів", "section_id": "power_outage#s3", "split": "train"}
+{"query": "надовго хватить 20000 мач на роутер і оптику", "section_id": "power_outage#s3", "split": "train"}
+{"query": "світло дали а інтернету немає що робити", "section_id": "power_outage#s4", "split": "train"}
+{"query": "включили електрику но вай фай не робить", "section_id": "power_outage#s4", "split": "train"}
+{"query": "Порядок перезавантаження абонентського обладнання після відновлення електропостачання", "section_id": "power_outage#s4", "split": "train"}
+{"query": "почему пропав інет після появи світла", "section_id": "power_outage#s4", "split": "train"}
+{"query": "довго немає інтернету хоча світло вже є", "section_id": "power_outage#s4", "split": "train"}
+{"query": "чи роблять перерахунок за відключення світла", "section_id": "power_outage#s5", "split": "train"}
+{"query": "вернут гроші за те що не було інета коли вимикали світло", "section_id": "power_outage#s5", "split": "train"}
+{"query": "Умови та правила надання компенсації абонентської плати під час блекаутів", "section_id": "power_outage#s5", "split": "train"}
+{"query": "зроблять знижку якщо через відключення не було зв’язку", "section_id": "power_outage#s5", "split": "train"}
+{"query": "компенсують дні без інтернету під час блекауту", "section_id": "power_outage#s5", "split": "val"}
+{"query": "вибір джерела живлення для роутера", "section_id": "power_outage#s6", "split": "train"}
+{"query": "як підключити роутер до павербанка і які характеристики дивитися", "section_id": "power_outage#s6", "split": "train"}
+{"query": "Шо треба купляти шоби інтернет робив без свєта і як його підібрати", "section_id": "power_outage#s6", "split": "val"}
+{"query": "Консультація щодо підбору безперебійника для інтернет-обладнання під час блекаутів", "section_id": "power_outage#s6", "split": "train"}
+{"query": "знижка на перші місяці", "section_id": "promotions#s1", "split": "train"}
+{"query": "акція 50 відсотків знижки на інтернет турбо гіга", "section_id": "promotions#s1", "split": "train"}
+{"query": "Хочу підключитись по акції щоб платити вполовину менше спочатку", "section_id": "promotions#s1", "split": "train"}
+{"query": "Деталі акційної пропозиції зі зниженою вартістю тарифу для нових абонентів", "section_id": "promotions#s1", "split": "train"}
+{"query": "річна передплата бонуси", "section_id": "promotions#s2", "split": "train"}
+{"query": "Яка вигода при внесенні коштів одразу за рік користування мережею", "section_id": "promotions#s2", "split": "train"}
+{"query": "Дайте скідку якщо я сразу за рік наперед закину гроші", "section_id": "promotions#s2", "split": "train"}
+{"query": "Умови та порядок надання бонусів у разі здійснення авансового платежу на дванадцять місяців", "section_id": "promotions#s2", "split": "train"}
+{"query": "як отримати гроші за запрошеного сусіда чи знайомого", "section_id": "promotions#s3", "split": "train"}
+{"query": "Які бонуси нараховуються за рекомендацію провайдера іншим людям", "section_id": "promotions#s3", "split": "train"}
+{"query": "Я порекомендував вашого інет знайомому, де мої гроші на рахунку", "section_id": "promotions#s3", "split": "train"}
+{"query": "Правила та регламент нарахування грошових винагород за програмою лояльності запроси товариша", "section_id": "promotions#s3", "split": "train"}
+{"query": "як включити 500 мегабіт без доплати", "section_id": "promotions#s4", "split": "train"}
+{"query": "хочу прискорити інтернет на два місяці по акції", "section_id": "promotions#s4", "split": "train"}
+{"query": "Як активувати безкоштовне збільшення швидкості в оптимал", "section_id": "promotions#s4", "split": "train"}
+{"query": "увеличение скорости тариф оптима", "section_id": "promotions#s4", "split": "train"}
+{"query": "акція підключення за гривню", "section_id": "promotions#s5", "split": "train"}
+{"query": "хочу подключить квартиру по акции за одну гривню", "section_id": "promotions#s5", "split": "train"}
+{"query": "де дивитися активні знижки", "section_id": "promotions#s6", "split": "train"}
+{"query": "як перевірити акцію в кабінеті", "section_id": "promotions#s6", "split": "train"}
+{"query": "чому зняло повну суму а не акційну", "section_id": "promotions#s6", "split": "train"}
+{"query": "как узнать до какого числа действует скидка", "section_id": "promotions#s6", "split": "train"}
+{"query": "перевірка умов поточних пропозицій на договорі", "section_id": "promotions#s6", "split": "train"}
+{"query": "вход в веб интерфейс асус", "section_id": "router_asus#s1", "split": "train"}
+{"query": "як підключити роутер через додаток на телефоні", "section_id": "router_asus#s1", "split": "train"}
+{"query": "Який тип підключення обирати в настройках маршрутизатора для FTTB?", "section_id": "router_asus#s2", "split": "val"}
+{"query": "як назвати свою сіточку wi-fi на роутері", "section_id": "router_asus#s3", "split": "train"}
+{"query": "де в асусі включити одну назву для 2.4 і 5 герц", "section_id": "router_asus#s3", "split": "train"}
+{"query": "Зміна параметрів бездротової мережі та встановлення ключів безпеки WPA2", "section_id": "router_asus#s3", "split": "train"}
+{"query": "хочу поміняти назву вай фаю і поставити новий пароль бо всі сусіди користуються", "section_id": "router_asus#s3", "split": "train"}
+{"query": "де в настройках асуса включити захист від вірусів", "section_id": "router_asus#s4", "split": "val"}
+{"query": "Оновлення мікропрограми маршрутизатора до актуальної версії", "section_id": "router_asus#s4", "split": "train"}
+{"query": "роутер глючить треба повний сброс зробити", "section_id": "router_asus#s5", "split": "train"}
+{"query": "Збереження поточної конфігурації перед повним скиданням пристрою", "section_id": "router_asus#s5", "split": "train"}
+{"query": "яка кнопка на роутері відповідає за скидання до заводських параметрів", "section_id": "router_asus#s5", "split": "train"}
+{"query": "карта мережі асус", "section_id": "router_asus#s6", "split": "val"}
+{"query": "як зробити гостьовий вайфай на асусі шоб не бачили мої файли", "section_id": "router_asus#s6", "split": "val"}
+{"query": "Щодо об'єднання кількох маршрутизаторів в єдину бездротову мережу AiMesh", "section_id": "router_asus#s6", "split": "train"}
+{"query": "роутер перестав роздавати іп адреси після перемикання режимів", "section_id": "router_asus#s6", "split": "train"}
+{"query": "де глянути логи з обривами зв'язку", "section_id": "router_asus#s6", "split": "val"}
+{"query": "немає інтернету бо втулив кабель в лан", "section_id": "router_general#s1", "split": "train"}
+{"query": "як правильно підключити проводи до маршрутизатора", "section_id": "router_general#s1", "split": "train"}
+{"query": "куда пхати шнур від інтернету бо нічого не працює", "section_id": "router_general#s1", "split": "train"}
+{"query": "Забув пароль адміністратора маршрутизатора та процедура скидання налаштувань кнопкою Reset", "section_id": "router_general#s2", "split": "train"}
+{"query": "як подивитися настройки вайфая через браузер", "section_id": "router_general#s2", "split": "train"}
+{"query": "де взяти логін і пароль для налаштування інтернету", "section_id": "router_general#s3", "split": "train"}
+{"query": "Вибір типу підключення WAN залежно від технології FTTB або GPON", "section_id": "router_general#s3", "split": "train"}
+{"query": "як настроїти динамічний іп", "section_id": "router_general#s3", "split": "train"}
+{"query": "який кабінет дивитися щоб дізнатися технологію інтернет підключення", "section_id": "router_general#s3", "split": "train"}
+{"query": "параметри pppoe", "section_id": "router_general#s4", "split": "train"}
+{"query": "чому пише помилка 651 і нема інтернету", "section_id": "router_general#s4", "split": "train"}
+{"query": "заміна роутера мас адреса", "section_id": "router_general#s5", "split": "train"}
+{"query": "прив'язка до mac адреси нового роутера", "section_id": "router_general#s5", "split": "train"}
+{"query": "як зберегти резервну копію налаштувань роутера", "section_id": "router_general#s6", "split": "train"}
+{"query": "навіщо часовий пояс в роутері", "section_id": "router_general#s6", "split": "train"}
+{"query": "офіційний додаток для налаштування роутера", "section_id": "router_general#s6", "split": "train"}
+{"query": "що робити після зміни маршрутизатора", "section_id": "router_general#s6", "split": "train"}
+{"query": "що означають лампочки на роутері", "section_id": "router_general#s7", "split": "train"}
+{"query": "помаранчевий індикатор інтернету на роутері", "section_id": "router_general#s7", "split": "train"}
+{"query": "не горить лампочка wan на маршрутизаторі", "section_id": "router_general#s7", "split": "train"}
+{"query": "чому блимає лампочка живлення на роутері", "section_id": "router_general#s7", "split": "train"}
+{"query": "як зайти в настройкі меркусус", "section_id": "router_mercusys#s1", "split": "train"}
+{"query": "mwlogin.net", "section_id": "router_mercusys#s1", "split": "train"}
+{"query": "настройка через телефон меркусус", "section_id": "router_mercusys#s1", "split": "train"}
+{"query": "як прописати PPPoE на меркусус", "section_id": "router_mercusys#s2", "split": "train"}
+{"query": "не горить інтернет на роутері меркусіс горить оранжевим", "section_id": "router_mercusys#s2", "split": "train"}
+{"query": "Налаштування WAN підключення та вибір типу мережі на роутері Mercusys", "section_id": "router_mercusys#s2", "split": "train"}
+{"query": "як підключити інтернет до нового роутера меркусус", "section_id": "router_mercusys#s2", "split": "train"}
+{"query": "настроїти динамічний іп меркусіс", "section_id": "router_mercusys#s2", "split": "train"}
+{"query": "зміна назви мережі та ssid wi-fi", "section_id": "router_mercusys#s3", "split": "train"}
+{"query": "як зробити щоб вайфай називався інакше на роутері меркусіс", "section_id": "router_mercusys#s3", "split": "train"}
+{"query": "як обновити прошивку меркусус", "section_id": "router_mercusys#s4", "split": "train"}
+{"query": "Процедура оновлення програмного забезпечення маршрутизатора Mercusys з файлу", "section_id": "router_mercusys#s4", "split": "train"}
+{"query": "як списати до заводських настройок меркусус", "section_id": "router_mercusys#s5", "split": "train"}
+{"query": "скільки часу тримати кнопку ресет на mercusys", "section_id": "router_mercusys#s5", "split": "train"}
+{"query": "сброс настроек mercusys кнопкой", "section_id": "router_mercusys#s5", "split": "train"}
+{"query": "чому греється mercusys на сонці", "section_id": "router_mercusys#s6", "split": "train"}
+{"query": "як знайти гостьову мережу в mercusys", "section_id": "router_mercusys#s6", "split": "val"}
+{"query": "немає української мови в інтерфейсі роутера меркусус", "section_id": "router_mercusys#s6", "split": "train"}
+{"query": "як зайти в налаштування тп лінк", "section_id": "router_tplink#s1", "split": "train"}
+{"query": "tplinkwifi.net не відкривається", "section_id": "router_tplink#s1", "split": "train"}
+{"query": "стандартний пароль admin admin tplink", "section_id": "router_tplink#s1", "split": "train"}
+{"query": "як налаштувати archer c6 через телефон", "section_id": "router_tplink#s1", "split": "train"}
+{"query": "адреса для входу в роутер tp-link", "section_id": "router_tplink#s1", "split": "val"}
+{"query": "налаштування інтернету archer c6", "section_id": "router_tplink#s2", "split": "train"}
+{"query": "швидке налаштування quick setup tp-link", "section_id": "router_tplink#s2", "split": "train"}
+{"query": "не підключається інтернет на тп лінк динамічний ip", "section_id": "router_tplink#s2", "split": "train"}
+{"query": "Які вимоги до довжини пароля бездротової мережі на маршрутизаторі?", "section_id": "router_tplink#s3", "split": "train"}
+{"query": "Пропав швидкий інтернет, як розділити діапазони 2.4 і 5 ГГц на роутері?", "section_id": "router_tplink#s3", "split": "train"}
+{"query": "де в налаштуваннях поклацати щоб перейменувати вайфай", "section_id": "router_tplink#s3", "split": "train"}
+{"query": "Чи можна оновлювати програмне забезпечення маршрутизатора самостійно?", "section_id": "router_tplink#s4", "split": "train"}
+{"query": "попередження при оновленні мікропрограми тп лінк", "section_id": "router_tplink#s4", "split": "train"}
+{"query": "Які існують способи примусового перезапуску апаратного забезпечення при зависанні?", "section_id": "router_tplink#s5", "split": "train"}
+{"query": "роутер глючить як його збросити повністю бо не паше", "section_id": "router_tplink#s5", "split": "train"}
+{"query": "де знаходиться кнопка скидання на корпусі тп лінка", "section_id": "router_tplink#s5", "split": "train"}
+{"query": "гостьова мережа tp-link", "section_id": "router_tplink#s6", "split": "train"}
+{"query": "як заблокувати чужий пристрій який підключився до мого вайфаю", "section_id": "router_tplink#s6", "split": "train"}
+{"query": "Які додаткові можливості безпеки та керування трафіком має маршрутизатор?", "section_id": "router_tplink#s6", "split": "train"}
+{"query": "як зробити щоб гості не бачили мої файли по вайфаю", "section_id": "router_tplink#s6", "split": "train"}
+{"query": "що буде якщо розсилати спам", "section_id": "security_rules#s1", "split": "train"}
+{"query": "чи можна підробляти айпі адресу в мережі провайдера", "section_id": "security_rules#s1", "split": "train"}
+{"query": "відповідальність за хакерські атаки та віруси", "section_id": "security_rules#s1", "split": "train"}
+{"query": "яких правил безпеки треба дотримуватись щоб не заблокували", "section_id": "security_rules#s1", "split": "train"}
+{"query": "чи можна ділити вайфай з сусідом", "section_id": "security_rules#s2", "split": "train"}
+{"query": "перепродаж інтернету", "section_id": "security_rules#s2", "split": "train"}
+{"query": "розподіл трафіку на кілька квартир", "section_id": "security_rules#s2", "split": "train"}
+{"query": "правила використання домашнього тарифу в комерційних цілях", "section_id": "security_rules#s2", "split": "train"}
+{"query": "як захистити роутер від злому", "section_id": "security_rules#s3", "split": "train"}
+{"query": "зміна пароля wi-fi", "section_id": "security_rules#s3", "split": "train"}
+{"query": "як зробити домашню мережу безпечною", "section_id": "security_rules#s3", "split": "train"}
+{"query": "як відключити доступ гостям до основної мережі", "section_id": "security_rules#s3", "split": "train"}
+{"query": "налаштування захисту бездротової мережі", "section_id": "security_rules#s3", "split": "train"}
+{"query": "шахраї дзвонять від імені провайдера", "section_id": "security_rules#s4", "split": "val"}
+{"query": "номер служби підтримки netline", "section_id": "security_rules#s4", "split": "train"}
+{"query": "як розпізнати фішинг та не віддати пароль від кабінету", "section_id": "security_rules#s4", "split": "train"}
+{"query": "злив даних картки шахраям що робити", "section_id": "security_rules#s4", "split": "val"}
+{"query": "включити обмеження інтернету по часу на роутері", "section_id": "security_rules#s5", "split": "train"}
+{"query": "провайдер фільтрує сайти чи ні", "section_id": "security_rules#s5", "split": "val"}
+{"query": "як перевірити чи хтось користується моїм вайфаєм", "section_id": "security_rules#s6", "split": "train"}
+{"query": "прийшло повідомлення про спам від провайдера що робити", "section_id": "security_rules#s6", "split": "train"}
+{"query": "як налаштувати гостьовий вайфай", "section_id": "security_rules#s7", "split": "train"}
+{"query": "як закрити доступ гостям до мого комп'ютера", "section_id": "security_rules#s7", "split": "train"}
+{"query": "паролі на камери спостереження та розумний дім", "section_id": "security_rules#s7", "split": "train"}
+{"query": "навіщо потрібна біла іп адреса", "section_id": "static_ip#s1", "split": "train"}
+{"query": "як підключитися до домашніх камер ззовні", "section_id": "static_ip#s1", "split": "val"}
+{"query": "динамічна і стабільна ip адреса різниця", "section_id": "static_ip#s1", "split": "train"}
+{"query": "робоча система вимагає виділену ip адресу", "section_id": "static_ip#s1", "split": "train"}
+{"query": "як підключити постійну іп адресу в кабінеті", "section_id": "static_ip#s2", "split": "train"}
+{"query": "Яка абонплата за фіксовану адресу і чи потрібна активація?", "section_id": "static_ip#s2", "split": "train"}
+{"query": "хочу зробити щоб айпішник не мінявся", "section_id": "static_ip#s2", "split": "train"}
+{"query": "як відключити статичний ip", "section_id": "static_ip#s3", "split": "train"}
+{"query": "якщо вимкнути постійну адресу, чи збережеться вона за мною при повторному підключенні", "section_id": "static_ip#s3", "split": "val"}
+{"query": "скасування послуги статичної адреси", "section_id": "static_ip#s3", "split": "train"}
+{"query": "де відмовитися від білої адреси", "section_id": "static_ip#s3", "split": "train"}
+{"query": "як налаштувати порт форвардинг для статичної IP", "section_id": "static_ip#s4", "split": "train"}
+{"query": "чому не працює порт 25 на статичній адресі", "section_id": "static_ip#s4", "split": "train"}
+{"query": "безпека з білою айпі адресою та камери", "section_id": "static_ip#s4", "split": "val"}
+{"query": "проблеми зі спамом та закриті порти", "section_id": "static_ip#s4", "split": "train"}
+{"query": "на роутері в уан порт приватна адреса що робити", "section_id": "static_ip#s5", "split": "train"}
+{"query": "як протестувати прокидання портів з телефону", "section_id": "static_ip#s5", "split": "train"}
+{"query": "чому не заходить на камеру з інтернету", "section_id": "static_ip#s5", "split": "val"}
+{"query": "підтримка допомагає налаштувати роутер з білим айпі", "section_id": "static_ip#s5", "split": "train"}
+{"query": "куди дзвоніть пропав інет срочно", "section_id": "support_contacts#s1", "split": "train"}
+{"query": "Який номер гарячої лінії вашої компанії?", "section_id": "support_contacts#s1", "split": "train"}
+{"query": "як написати в підтримку", "section_id": "support_contacts#s1", "split": "train"}
+{"query": "номер горячої лінії netline", "section_id": "support_contacts#s1", "split": "train"}
+{"query": "де можна расторнуть договор в києві", "section_id": "support_contacts#s2", "split": "val"}
+{"query": "Який графік роботи центрального офісу компанії?", "section_id": "support_contacts#s2", "split": "train"}
+{"query": "время работы офиса на прикладной", "section_id": "support_contacts#s2", "split": "train"}
+{"query": "що треба для дзвінка в підтримку", "section_id": "support_contacts#s3", "split": "train"}
+{"query": "какие данные называть оператору", "section_id": "support_contacts#s3", "split": "train"}
+{"query": "Яку інформацію необхідно підготувати перед зверненням до служби технічної підтримки?", "section_id": "support_contacts#s3", "split": "train"}
+{"query": "що питають коли дзвониш про поломку", "section_id": "support_contacts#s3", "split": "train"}
+{"query": "номер договору обязателен для жалобы", "section_id": "support_contacts#s3", "split": "train"}
+{"query": "чи можуть дати інфу іншій людині", "section_id": "support_contacts#s4", "split": "train"}
+{"query": "почему оператор не говорит баланс мужа", "section_id": "support_contacts#s4", "split": "train"}
+{"query": "Які правила ідентифікації абонентів діють під час звернення?", "section_id": "support_contacts#s4", "split": "train"}
+{"query": "чи законно що оператор просить паспортні дані", "section_id": "support_contacts#s4", "split": "val"}
+{"query": "співробітники просять пін код карти", "section_id": "support_contacts#s4", "split": "train"}
+{"query": "написати скаргу на оператора", "section_id": "support_contacts#s5", "split": "train"}
+{"query": "як залишити відгук про роботу", "section_id": "support_contacts#s5", "split": "train"}
+{"query": "скільки днів розглядають скаргу", "section_id": "support_contacts#s5", "split": "train"}
+{"query": "незадоволений сервісом куди писати", "section_id": "support_contacts#s5", "split": "train"}
+{"query": "як зв'язатися з оператором колл центру", "section_id": "support_contacts#s6", "split": "train"}
+{"query": "номер договору в голосовому меню", "section_id": "support_contacts#s6", "split": "train"}
+{"query": "як написати листа в підтримку", "section_id": "support_contacts#s6", "split": "train"}
+{"query": "бот не відповідає що робити", "section_id": "support_contacts#s6", "split": "train"}
+{"query": "що робити зі складними питаннями", "section_id": "support_contacts#s6", "split": "train"}
+{"query": "як користуватися чат ботом підтримки", "section_id": "support_contacts#s7", "split": "train"}
+{"query": "бот не знає відповіді", "section_id": "support_contacts#s7", "split": "val"}
+{"query": "як очистити історію в чаті", "section_id": "support_contacts#s7", "split": "val"}
+{"query": "чи можна кидати паспорт в чат бот", "section_id": "support_contacts#s7", "split": "train"}
+{"query": "питання до телеграм бота провайдера", "section_id": "support_contacts#s7", "split": "train"}
+{"query": "зміна тарифу через особистий кабінет", "section_id": "tariffs_change#s1", "split": "train"}
+{"query": "як перейти на інший тариф по телефону", "section_id": "tariffs_change#s1", "split": "train"}
+{"query": "перехід на дорожчий тариф", "section_id": "tariffs_change#s2", "split": "train"}
+{"query": "хочу перейти на швидший інет но грошей спишеться разниця чи як", "section_id": "tariffs_change#s2", "split": "train"}
+{"query": "Зміна тарифного плану на дорожчий з доплатою", "section_id": "tariffs_change#s2", "split": "train"}
+{"query": "чому не міняється швидкість на більшу", "section_id": "tariffs_change#s2", "split": "train"}
+{"query": "якщо ял зроблю дорожчий тариф коли він включиться", "section_id": "tariffs_change#s2", "split": "train"}
+{"query": "Зниження абонентської плати та зміна пакету послуг з наступного місяця", "section_id": "tariffs_change#s3", "split": "train"}
+{"query": "подала заявку на меншу швидкість а вона не змінилася", "section_id": "tariffs_change#s3", "split": "train"}
+{"query": "який інет подключить для дому і для ігор", "section_id": "tariffs_change#s4", "split": "val"}
+{"query": "Вибір оптимального тарифного плану залежно від кількості пристроїв", "section_id": "tariffs_change#s4", "split": "train"}
+{"query": "чи потягне мій роутер нову швидкість", "section_id": "tariffs_change#s4", "split": "val"}
+{"query": "зміна тарифу при боргу", "section_id": "tariffs_change#s5", "split": "train"}
+{"query": "Зміна тарифного плану за наявності непогашеного залугу на рахунку", "section_id": "tariffs_change#s5", "split": "train"}
+{"query": "в мене заблокували інет через мінус і не дають вибрати інший план", "section_id": "tariffs_change#s5", "split": "train"}
+{"query": "якщо я в мінусі можна зминити швидкість", "section_id": "tariffs_change#s5", "split": "train"}
+{"query": "коли почне діяти новий тариф", "section_id": "tariffs_change#s6", "split": "train"}
+{"query": "Чому після переходу на швидший тариф швидкість інтернету не збільшилася?", "section_id": "tariffs_change#s6", "split": "train"}
+{"query": "Чи зміниться номер договору або налаштування роутера при переході на інший тариф?", "section_id": "tariffs_change#s6", "split": "train"}
+{"query": "актуальна лінійка тарифівнетлайн", "section_id": "tariffs_internet#s1", "split": "train"}
+{"query": "Чи є обмеження по трафіку ввечері у вашому інтернеті?", "section_id": "tariffs_internet#s1", "split": "train"}
+{"query": "інтернет для квартири в Києві ціни і гігабіт", "section_id": "tariffs_internet#s1", "split": "train"}
+{"query": "найдешевший тариф", "section_id": "tariffs_internet#s2", "split": "train"}
+{"query": "тариф старт характеристики", "section_id": "tariffs_internet#s2", "split": "train"}
+{"query": "Чи вистачить тарифу на 100 мегабіт для перегляду фільмів у Full HD?", "section_id": "tariffs_internet#s2", "split": "train"}
+{"query": "Який роутер потрібен для найдешевшого тарифу?", "section_id": "tariffs_internet#s2", "split": "train"}
+{"query": "Чи є якась знижка чи акція на тариф Старт?", "section_id": "tariffs_internet#s2", "split": "train"}
+{"query": "найпопулярніший тариф для сімї", "section_id": "tariffs_internet#s3", "split": "train"}
+{"query": "інтернет для онлайн ігор і 4к відео на телевізорі", "section_id": "tariffs_internet#s3", "split": "train"}
+{"query": "500 мбіт", "section_id": "tariffs_internet#s4", "split": "train"}
+{"query": "тариф за триста п'ятдесят гривень", "section_id": "tariffs_internet#s4", "split": "train"}
+{"query": "Який роутер треба для швидкого інтернету щоб тягнув стріми та великі файли", "section_id": "tariffs_internet#s4", "split": "train"}
+{"query": "Що входить в тариф Турбо від NetLine та які технічні вимоги до обладнання", "section_id": "tariffs_internet#s4", "split": "train"}
+{"query": "гігабітний інтернет", "section_id": "tariffs_internet#s5", "split": "train"}
+{"query": "інтернет в приватний сектор", "section_id": "tariffs_internet#s6", "split": "val"}
+{"query": "тариф дім ціна", "section_id": "tariffs_internet#s6", "split": "train"}
+{"query": "інтернет по олону в селі", "section_id": "tariffs_internet#s6", "split": "train"}
+{"query": "Чи є ліміт на кількість підключених гаджетів до роутера вдома", "section_id": "tariffs_internet#s7", "split": "train"}
+{"query": "Які зовнішні фактори та навантаження впливають на реальні показники швидкості завантаження файлів", "section_id": "tariffs_internet#s7", "split": "train"}
+{"query": "розшифровка рахунку за інтернет", "section_id": "tariffs_internet#s8", "split": "train"}
+{"query": "чому зняло більше грошей чим зазвичай", "section_id": "tariffs_internet#s8", "split": "val"}
+{"query": "де подивитися за що списують кошти в кабінеті", "section_id": "tariffs_internet#s8", "split": "train"}
+{"query": "як правильно надіслати скаргу на незрозуміле списання з рахунку", "section_id": "tariffs_internet#s8", "split": "train"}
+{"query": "оплата і бонуси в особистому кабінеті netline", "section_id": "tariffs_internet#s8", "split": "train"}
+{"query": "какой диапазон вайфай лучше выбрать для игр", "section_id": "wifi_settings#s1", "split": "train"}
+{"query": "чому 5ггц працює швидше але гірше пробиває стіни", "section_id": "wifi_settings#s1", "split": "val"}
+{"query": "порівняння 2.4 і 5 гігагерц", "section_id": "wifi_settings#s1", "split": "train"}
+{"query": "какой вай фай роутер лучше 2.4 чи 5", "section_id": "wifi_settings#s1", "split": "val"}
+{"query": "як правильно розташувати маршрутизатор", "section_id": "wifi_settings#s2", "split": "train"}
+{"query": "чому не можна ховати роутер в шафу", "section_id": "wifi_settings#s2", "split": "train"}
+{"query": "що робити якщо вай фай не добиває до дальньої кімнати", "section_id": "wifi_settings#s2", "split": "train"}
+{"query": "як змінити канал wi-fi", "section_id": "wifi_settings#s3", "split": "train"}
+{"query": "як зменшити вплив сусідських мереж на вай фай", "section_id": "wifi_settings#s3", "split": "val"}
+{"query": "програма для перевірки каналів роутера", "section_id": "wifi_settings#s3", "split": "train"}
+{"query": "ширина каналу 20 чи 40 мгц", "section_id": "wifi_settings#s3", "split": "train"}
+{"query": "куди звернутися щоб поміняти ключ до вайфаю", "section_id": "wifi_settings#s4", "split": "train"}
+{"query": "Як оновити пароль до бездротової мережі в налаштуваннях маршрутизатора?", "section_id": "wifi_settings#s4", "split": "val"}
+{"query": "Провайдер може нагадати поточний ключ до домашньої мережі?", "section_id": "wifi_settings#s4", "split": "train"}
+{"query": "не бачить мережу 5ггц", "section_id": "wifi_settings#s5", "split": "train"}
+{"query": "чому старий телефон не підключається до вайфаю 5 ггц", "section_id": "wifi_settings#s5", "split": "train"}
+{"query": "Що робити, якщо жоден гаджет у будинку не виявляє високошвидкісний діапазон мережі?", "section_id": "wifi_settings#s5", "split": "val"}
+{"query": "немає п'ять ггц в списку мереж", "section_id": "wifi_settings#s5", "split": "val"}
+{"query": "Як налаштувати роутер, щоб пристрої розумного дому бачили вайфай?", "section_id": "wifi_settings#s5", "split": "train"}
+{"query": "скільки гаджетів тягне роутер", "section_id": "wifi_settings#s6", "split": "train"}
+{"query": "чи витримає домашній вайфай багато телефонів і телевізор", "section_id": "wifi_settings#s6", "split": "val"}
+{"query": "Скільки бездротових клієнтів одночасно може обслуговувати стандартний маршрутизатор у квартирі?", "section_id": "wifi_settings#s6", "split": "val"}
+{"query": "тромозить інтернет бо багато пристроїв підключено", "section_id": "wifi_settings#s6", "split": "val"}
+{"query": "Як розвантажити домашню мережу та куди краще підключити смарт або телевізор?", "section_id": "wifi_settings#s6", "split": "train"}
+{"query": "мертві зони вайфай чому немає сигналу", "section_id": "wifi_settings#s7", "split": "val"}
+{"query": "пропадає інтернет в іншій кімнаті", "section_id": "wifi_settings#s7", "split": "train"}
+{"query": "Чому бездротовий сигнал зникає за товстими стінами і де краще поставити маршрутизатор?", "section_id": "wifi_settings#s7", "split": "train"}
+{"query": "слабий вайфай на кухні", "section_id": "wifi_settings#s7", "split": "train"}
+{"query": "Як покращити покриття мережі по всій квартирі без заміни обладнання?", "section_id": "wifi_settings#s7", "split": "train"}

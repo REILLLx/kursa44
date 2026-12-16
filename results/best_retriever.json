@@ -1,0 +1,6 @@
+{
+  "mode": "hybrid_rerank",
+  "dense_model": "models/e5-small-netline",
+  "stem_prefix": 5,
+  "weight_dense": 2.0
+}

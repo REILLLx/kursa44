@@ -1,0 +1,120 @@
+# Усі параметри проєкту. Секрети — лише в .env.
+
+seed: 42
+
+logging:
+  level: INFO
+
+llm:
+  # Актуальні назви: python scripts/check_models.py
+  chat_model: gemini-3.5-flash-lite
+  judge_model: gemini-3.1-flash-lite   # 3.8-flash має лише 20 запитів/добу на free tier
+  judge_thinking_level: low   # менше «роздумів» — швидший і дешевший суддя
+  temperature: 0.3
+  rpm: 10                 # запитів за хвилину (безкоштовний тариф)
+  max_retries: 6
+  backoff_base_s: 2.0
+  backoff_max_s: 60.0
+  timeout_s: 180
+  cache_enabled: true
+  cache_path: results/llm_cache.sqlite
+
+chunking:
+  strategy: section       # section | fixed
+  max_words: 220          # section: довші секції ріжуться
+  fixed_size: 128         # fixed: розмір вікна в словах
+  overlap: 0.15
+  add_title: true
+
+bm25:
+  stem_prefix: 5          # 0 | 5 | 6
+  k1: 1.5
+  b: 0.75
+
+embeddings:
+  default: intfloat/multilingual-e5-small
+  batch_size: 32
+  cache_dir: results/emb_cache
+  models:
+    sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2:
+      query_prefix: ""
+      passage_prefix: ""
+    intfloat/multilingual-e5-small:
+      query_prefix: "query: "
+      passage_prefix: "passage: "
+    intfloat/multilingual-e5-base:
+      query_prefix: "query: "
+      passage_prefix: "passage: "
+    BAAI/bge-m3:
+      query_prefix: ""
+      passage_prefix: ""
+    models/e5-small-netline:
+      query_prefix: "query: "
+      passage_prefix: "passage: "
+
+hybrid:
+  rrf_k: 60
+  candidates: 20
+  weight_bm25: 1.0
+  weight_dense: 2.0
+
+reranker:
+  model: BAAI/bge-reranker-v2-m3
+  fallback_model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+  n_candidates: 20
+  max_length: 512
+
+retrieval:
+  k: 5
+
+agent:
+  default_mode: dense   # швидкість для чату; reranker ~9 с (docs/decisions.md). no_rag | bm25 | dense | hybrid | hybrid_rerank
+  finetuned_embeddings: true   # якщо models/ немає — базова e5-small
+  history_size: 10
+  max_tool_steps: 5
+  persist_history: false
+
+paths:
+  kb_dir: data/kb
+  kb_facts: data/kb_facts.yaml
+  questions: data/eval/questions.jsonl
+  dialogs: data/eval/dialogs.yaml
+  train_pairs: data/train/pairs.jsonl
+  mock_db: data/mock_db.sqlite
+  results_dir: results
+  finetuned_model: models/e5-small-netline
+  bot_logs: results/bot_logs.jsonl
+
+experiments:
+  e1:
+    dense_models:
+      - sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+      - intfloat/multilingual-e5-small
+      - intfloat/multilingual-e5-base
+    include_bge_m3: false
+    ks: [1, 3, 5, 10]
+  e2:
+    fixed_sizes: [64, 128, 256, 512]
+    overlap: 0.15
+  e3:
+    base_model: intfloat/multilingual-e5-small
+    compare_model: intfloat/multilingual-e5-base
+    batch_size: 32
+    lr: 2.0e-5
+    epochs: 4
+    warmup_ratio: 0.1
+    patience: 2
+    seeds: [42, 43, 44]
+    max_pairs: null           # обмежити, якщо тренування на CPU надто довге
+    leak_threshold: 0.9
+    val_ratio: 0.15
+    pairs_per_section: 5
+  e4:
+    num_questions: 60         # план 100×3; зменшено через ліміт 500 запитів/добу (free tier)
+    runs: 2
+    temperature: 0.7
+    k_values: [3, 5]
+    judge_batch_size: 5
+    manual_check_size: 30
+  e5:
+    mode: null                # null = agent.default_mode

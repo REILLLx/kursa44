@@ -1,0 +1,73 @@
+# Єдине джерело істини для цифр. Ключі *_uah — усі дозволені суми в документах KB
+# (перевіряє scripts/validate_data.py). Компанія та всі дані вигадані.
+company:
+  name: NetLine
+  city: Київ
+  technologies: [GPON, FTTB, IPTV]
+  site: netline.example
+  cabinet: my.netline.example
+  email: support@netline.example
+  office_address: "вул. Прикладна, 10"
+  office_hours: "пн–пт 9:00–19:00, сб 10:00–16:00, нд вихідний"
+  support_hours: "цілодобово"
+  master_hours: "щодня 8:00–20:00"
+phones:
+  support: "0 800 000 512"
+  support_city: "(044) 000-12-12"
+tariffs:
+  start:    {name: "Старт",   speed_mbps: 100,  price_uah: 200}
+  optimal:  {name: "Оптимал", speed_mbps: 300,  price_uah: 275}
+  turbo:    {name: "Турбо",   speed_mbps: 500,  price_uah: 350}
+  giga:     {name: "Гіга",    speed_mbps: 1000, price_uah: 450}
+  house:    {name: "Дім",     speed_mbps: 300,  price_uah: 400}
+iptv:
+  basic:   {name: "ТБ Базовий",     channels: 80,  price_uah: 80,  devices: 2}
+  optimal: {name: "ТБ Оптимальний", channels: 140, price_uah: 150, devices: 3}
+  premium: {name: "ТБ Преміум",     channels: 220, price_uah: 250, devices: 5}
+static_ip: {monthly_uah: 70, activation_uah: 100}
+connection:
+  apartment_uah: 300
+  apartment_promo_uah: 1
+  house_uah: 1500
+  house_cable_free_m: 100
+  cable_extra_per_m_uah: 25
+  processing: "1 робочий день"
+  apartment_days: "1–3 робочі дні"
+  house_days: "до 7 робочих днів"
+equipment:
+  onu_buy_uah: 1400
+  router_rent_monthly_uah: 50
+  router_basic_buy_uah: 1200
+  router_wifi6_buy_uah: 1900
+payment:
+  debit_day: 1
+  grace_days: 3
+  promised_days: 5
+  promised_max_debt_uah: 500
+  autopay_day: 28
+  reconnect_after_90_days_uah: 200
+promotions:
+  half_months: 3
+  turbo_half_uah: 175
+  giga_half_uah: 225
+  friend_bonus_uah: 150
+  winter_until: "28.02.2027"
+services:
+  visit_client_fault_uah: 250
+  router_setup_uah: 200
+  cable_replace_uah: 150
+  cable_per_m_uah: 20
+  moving_extra_uah: 200
+  static_ip_pause_uah: 30
+  free_uah: 0
+  pause_min_days: 7
+  pause_max_days_per_year: 90
+  refund_banking_days: 10
+  equipment_return_days: 14
+outages:
+  repair_hours: 24
+  planned_notice_hours: 48
+  compensation_after_hours: 24
+  compensation_apply_days: 30
+  gpon_backup_hours: 8
+  fttb_backup_hours: 3
